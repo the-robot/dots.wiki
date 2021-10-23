@@ -8,7 +8,7 @@
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
-- [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes)
+- [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/)
 
 ### Developer
 - [Cookie-Editor](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/)
