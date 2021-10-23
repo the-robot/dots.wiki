@@ -1,15 +1,15 @@
-**Password Managers**
+### Password Managers
 - [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/)
 - [LassPass](https://addons.mozilla.org/en-US/firefox/addon/lastpass-password-manager/)
 
-**Blockers**
+### Blockers
 - [FB Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
 - [FB Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
 
-**Utility**
+### Utility
 - [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
 - [Cookie-Editor](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/)
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
