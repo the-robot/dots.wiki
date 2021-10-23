@@ -1,1 +1,1 @@
-Welcome to the dots wiki!
+[Firefox Plugins](https://github.com/the-robot/dots/wiki/Useful-Firefox-Extensions)
