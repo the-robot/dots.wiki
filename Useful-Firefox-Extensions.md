@@ -10,7 +10,7 @@
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
 - [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/)
 
-### Developer
+### Developer Tools
 - [Cookie-Editor](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/)
 - [FoxyProxy](https://addons.mozilla.org/en-US/firefox/addon/foxyproxy-standard/)
 - [Wappalyzer](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer/)
