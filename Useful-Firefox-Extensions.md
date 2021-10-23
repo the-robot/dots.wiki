@@ -3,9 +3,9 @@
 - [LassPass](https://addons.mozilla.org/en-US/firefox/addon/lastpass-password-manager/)
 
 **Blockers**
+- [FB Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
 - [FB Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
-- [FB Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
 
