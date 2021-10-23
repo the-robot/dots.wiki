@@ -10,13 +10,15 @@
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
 - [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes)
 
-### Utility
-- [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
+### Developer
 - [Cookie-Editor](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/)
-- [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
 - [FoxyProxy](https://addons.mozilla.org/en-US/firefox/addon/foxyproxy-standard/)
-- [Grammarly](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
-- [Redirect Blocker](https://addons.mozilla.org/en-US/firefox/addon/redirect-blocker/)
 - [Wappalyzer](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer/)
 - [HackBar Quantum](https://addons.mozilla.org/en-US/firefox/addon/hackbar-quantum/)
+
+### Utility
+- [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
+- [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
+- [Grammarly](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
+- [Redirect Blocker](https://addons.mozilla.org/en-US/firefox/addon/redirect-blocker/)
 
