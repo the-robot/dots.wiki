@@ -1,0 +1,21 @@
+**Password Managers**
+- [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/)
+- [LassPass](https://addons.mozilla.org/en-US/firefox/addon/lastpass-password-manager/)
+
+**Blockers**
+- [FB Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
+- [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
+- [FB Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
+- [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
+- [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
+
+**Utility**
+- [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
+- [Cookie-Editor](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/)
+- [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
+- [FoxyProxy](https://addons.mozilla.org/en-US/firefox/addon/foxyproxy-standard/)
+- [Grammarly](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
+- [Redirect Blocker](https://addons.mozilla.org/en-US/firefox/addon/redirect-blocker/)
+- [Wappalyzer](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer/)
+- [HackBar Quantum](https://addons.mozilla.org/en-US/firefox/addon/hackbar-quantum/)
+
