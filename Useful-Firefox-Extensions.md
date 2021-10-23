@@ -8,6 +8,7 @@
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
+- [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes)
 
 ### Utility
 - [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
