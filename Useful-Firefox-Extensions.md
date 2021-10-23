@@ -8,6 +8,7 @@
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
+- [Redirect Blocker](https://addons.mozilla.org/en-US/firefox/addon/redirect-blocker/)
 - [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/)
 
 ### Developer Tools
@@ -20,5 +21,4 @@
 - [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
 - [Grammarly](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
-- [Redirect Blocker](https://addons.mozilla.org/en-US/firefox/addon/redirect-blocker/)
 
