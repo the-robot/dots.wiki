@@ -2,7 +2,7 @@
 - [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/)
 - [LassPass](https://addons.mozilla.org/en-US/firefox/addon/lastpass-password-manager/)
 
-### Blockers
+### Content Blockers
 - [FB Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
 - [FB Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
