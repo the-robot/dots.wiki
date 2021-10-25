@@ -18,6 +18,7 @@
 - [HackBar Quantum](https://addons.mozilla.org/en-US/firefox/addon/hackbar-quantum/)
 
 ### Utility
+- [Image Block X](https://addons.mozilla.org/en-US/firefox/addon/image-block-x/)
 - [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
 - [Grammarly](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
