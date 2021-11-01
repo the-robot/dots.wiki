@@ -31,6 +31,6 @@
 - [MetaMask](https://addons.mozilla.org/en-US/firefox/addon/ether-metamask/)
 - [Ronin Wallet](https://addons.mozilla.org/en-US/firefox/addon/ronin-wallet/)
 
-### Theme
+### Themes
 - [Artic Nord Theme](https://addons.mozilla.org/en-US/firefox/addon/arctic-nord-theme/)
 - [Nord Polar Night Theme](https://addons.mozilla.org/en-US/firefox/addon/nord-polar-night-theme/)
