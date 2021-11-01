@@ -5,6 +5,7 @@
 ### Content Blockers
 - [FB Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
 - [FB Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
+- [FBCleaner](https://addons.mozilla.org/en-US/firefox/addon/fbcleaner/)
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
 - [Don't track me Google](https://addons.mozilla.org/en-US/firefox/addon/dont-track-me-google1/)
@@ -29,3 +30,7 @@
 ### Crypto
 - [MetaMask](https://addons.mozilla.org/en-US/firefox/addon/ether-metamask/)
 - [Ronin Wallet](https://addons.mozilla.org/en-US/firefox/addon/ronin-wallet/)
+
+### Theme
+- [Artic Nord Theme](https://addons.mozilla.org/en-US/firefox/addon/arctic-nord-theme/)
+- [Nord Polar Night Theme](https://addons.mozilla.org/en-US/firefox/addon/nord-polar-night-theme/)
