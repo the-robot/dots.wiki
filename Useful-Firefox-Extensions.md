@@ -23,3 +23,6 @@
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
 - [Grammarly](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
 
+### Crypto
+- [MetaMask](https://addons.mozilla.org/en-US/firefox/addon/ether-metamask/)
+- [Ronin Wallet](https://addons.mozilla.org/en-US/firefox/addon/ronin-wallet/)
