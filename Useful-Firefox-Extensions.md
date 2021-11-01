@@ -18,6 +18,7 @@
 - [HackBar Quantum](https://addons.mozilla.org/en-US/firefox/addon/hackbar-quantum/)
 
 ### Utility
+- [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/)
 - [Image Block X](https://addons.mozilla.org/en-US/firefox/addon/image-block-x/)
 - [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
