@@ -7,6 +7,7 @@
 - [FB Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
+- [Don't track me Google](https://addons.mozilla.org/en-US/firefox/addon/dont-track-me-google1/)
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
 - [Redirect Blocker](https://addons.mozilla.org/en-US/firefox/addon/redirect-blocker/)
 - [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/)
@@ -19,6 +20,7 @@
 
 ### Utility
 - [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/)
+- [User-Agent Switcher and Manager](https://addons.mozilla.org/en-US/firefox/addon/user-agent-string-switcher/)
 - [Image Block X](https://addons.mozilla.org/en-US/firefox/addon/image-block-x/)
 - [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
