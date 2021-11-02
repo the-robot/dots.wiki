@@ -27,10 +27,6 @@
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
 - [Grammarly](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
 
-### 5. Crypto
-- [MetaMask](https://addons.mozilla.org/en-US/firefox/addon/ether-metamask/)
-- [Ronin Wallet](https://addons.mozilla.org/en-US/firefox/addon/ronin-wallet/)
-
-### 6. Themes
+### 5. Themes
 - [Artic Nord Theme](https://addons.mozilla.org/en-US/firefox/addon/arctic-nord-theme/)
 - [Nord Polar Night Theme](https://addons.mozilla.org/en-US/firefox/addon/nord-polar-night-theme/)
