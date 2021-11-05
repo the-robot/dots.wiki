@@ -6,7 +6,7 @@
 - [FB Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
 - [Ad Blocker for Facebook™](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
 - [FBCleaner](https://addons.mozilla.org/en-US/firefox/addon/fbcleaner/)
-- [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
+- [AdBlocker for YouTube™](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
 - [Don't track me Google](https://addons.mozilla.org/en-US/firefox/addon/dont-track-me-google1/)
 - [UBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
