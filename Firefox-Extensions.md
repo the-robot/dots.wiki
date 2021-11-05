@@ -4,7 +4,7 @@
 
 ### 2. Content Blockers
 - [FB Container](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/)
-- [FB Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
+- [Ad Blocker for Facebook™](https://addons.mozilla.org/en-US/firefox/addon/fb_ad_block/)
 - [FBCleaner](https://addons.mozilla.org/en-US/firefox/addon/fbcleaner/)
 - [YT Ad Blocker](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-youtube/)
 - [Google Search Ad Remover](https://addons.mozilla.org/en-US/firefox/addon/google-search-ad-remover/)
