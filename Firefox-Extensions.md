@@ -1,3 +1,5 @@
+If you are looking for Firefox alternative, [LibreWolf](https://librewolf.net) is pretty cool.
+
 ### 1. Password Managers
 - [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/)
 - [LassPass](https://addons.mozilla.org/en-US/firefox/addon/lastpass-password-manager/)
@@ -12,6 +14,8 @@
 - [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
 - [Redirect Blocker](https://addons.mozilla.org/en-US/firefox/addon/redirect-blocker/)
 - [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/)
+- [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/)
+- [CanvasBlocker](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/)
 
 ### 3. Developer Tools
 - [Cookie-Editor](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/)
@@ -20,7 +24,6 @@
 - [HackBar Quantum](https://addons.mozilla.org/en-US/firefox/addon/hackbar-quantum/)
 
 ### 4. Utility
-- [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/)
 - [User-Agent Switcher and Manager](https://addons.mozilla.org/en-US/firefox/addon/user-agent-string-switcher/)
 - [Image Block X](https://addons.mozilla.org/en-US/firefox/addon/image-block-x/)
 - [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
