@@ -16,6 +16,7 @@ If you are looking for Firefox alternative, [LibreWolf](https://librewolf.net) i
 - [LocalCDN](https://addons.mozilla.org/en-US/firefox/addon/localcdn-fork-of-decentraleyes/)
 - [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/)
 - [CanvasBlocker](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/)
+- [Firefox Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/)
 
 ### 3. Developer Tools
 - [Cookie-Editor](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/)
@@ -29,6 +30,7 @@ If you are looking for Firefox alternative, [LibreWolf](https://librewolf.net) i
 - [Awesome Screenshot](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/)
 - [Dark Reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
 - [Grammarly](https://addons.mozilla.org/en-US/firefox/addon/grammarly-1/)
+- [Random User Agent](https://addons.mozilla.org/en-US/firefox/addon/random_user_agent/)
 
 ### 5. Themes
 - [Artic Nord Theme](https://addons.mozilla.org/en-US/firefox/addon/arctic-nord-theme/)
